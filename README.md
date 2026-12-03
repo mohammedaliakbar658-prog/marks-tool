@@ -8,3 +8,4 @@ Laboratory project for Project Management (with Git), 1BCSL307A.
 cp .env.example .env
 cp .env.example .env
 >>>>>>> c6089083811d80d1ccee8d30bcff8d75224c2ea7
+add
